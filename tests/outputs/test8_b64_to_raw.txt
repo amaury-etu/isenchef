@@ -1,0 +1,4 @@
+Hello World!
+This is a test for base64 encoding.
+1234567890
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
